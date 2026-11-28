@@ -8,11 +8,11 @@
 
 using namespace std;
 
-class GlutJoystick : public QThread
+class Joystick : public QThread
 {
     Q_OBJECT
 public:
-    explicit GlutJoystick(QObject *parent = 0);
+    explicit Joystick(QObject *parent = 0);
 
 signals:
     void onAxeYaw(float value);
