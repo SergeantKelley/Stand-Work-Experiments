@@ -5,12 +5,12 @@
 
 #define _USE_MATH_DEFINES
 
-GlutJoystick::GlutJoystick(QObject *parent) : QThread(parent)
+Joystick::GlutJoystick(QObject *parent) : QThread(parent)
 {
 
 }
 // joystick poll interval equals 50 ms
-void GlutJoystick::JoystickTimerCallback(int jID)
+void Joystick::JoystickTimerCallback(int jID)
 {
     int axesCount = 0;
     int buttonCount = 0;
@@ -55,7 +55,7 @@ static void getJoystickInfo(int jID)
     fflush(stdout);
 }
 // Main Entry Point
-void GlutJoystick::run()
+void Joystick::run()
 {
         if (not glfwInit())
         {
